@@ -6,7 +6,7 @@ SC provides a personal cabinet to monitor cryptocurrency quotes. The website hig
 
 <h3>🖼 Preview</h3>
 
-![sc-project](https://github.com/oscar223Po/sc-site/assets/99406219/3b501cf6-a9ba-4730-b411-0de49d6514d9)
+![sc-project](https://github.com/oscarzhantaev/sc-site/assets/99406219/3b501cf6-a9ba-4730-b411-0de49d6514d9)
 
 ---
 
